@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CubMart</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav class="navbar navbar-expand-lg shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <span class="cub">Cub</span><span class="mart">Mart</span>
+            </a>
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link " href="#home">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle"
+                           href="#"
+                           role="button"
+                           data-bs-toggle="dropdown">
+                            Shop
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#electronics">Electronics</a></li>
+                            <li><a class="dropdown-item" href="#fashion">Fashion</a></li>
+                            <li><a class="dropdown-item" href="#home-category">Home</a></li>
+                            <li><a class="dropdown-item" href="#beauty">Beauty</a></li>
+                            <li><a class="dropdown-item" href="#sports">Sports</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#deals">Deals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+<section id="home" class="hero">
+    <div class="circle circle1"></div>
+    <div class="circle circle2"></div>
+    <div class="circle circle3"></div>
+    <div class="container">
+        <div class="hero-content">
+            <h1>
+               Welcome to <span class="cub">Cub</span><span class="mart">Mart</span><br>
+               Everything You Need, All in One Place
+            </h1>
+            <p>
+                Explore electronics, fashion, home essentials, beauty products,
+                and more—all in one place and at the lowest prices.
+            </p>
+            <a href="#featured-products" class="hero-btn">
+                Explore Products
+            </a>
+            <div class="scroll-down">
+                <i class="bi bi-chevron-double-down"></i>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="why-shop">
+    <div class="container">
+        <h2>Why Shop With Us?</h2>
+        <div class="why-grid">
+    <div class="why-card">
+        <i class="bi bi-truck"></i>
+        <h3>Fast Delivery</h3>
+        <p>Receive your orders quickly and safely at your doorstep.</p>
+    </div>
+    <div class="why-card">
+        <i class="bi bi-shield-lock"></i>
+        <h3>Secure Shopping</h3>
+        <p>Your personal and payment information is always protected.</p>
+    </div>
+    <div class="why-card">
+        <i class="bi bi-patch-check"></i>
+        <h3>Quality Products</h3>
+        <p>Carefully selected products to ensure the best quality.</p>
+    </div>
+    <div class="why-card">
+        <i class="bi bi-headset"></i>
+        <h3>24/7 Support</h3>
+        <p>Our support team is always ready to help you anytime.</p>
+    </div>
+</div>
+</section>
+<section class="categories">
+    <div class="container">
+        <h2>Shop by Category</h2>
+        <div class="categories-list">
+            <a href="#electronics">Electronics</a>
+            <a href="#fashion">Fashion</a>
+            <a href="#home-category">Home</a>
+            <a href="#beauty">Beauty</a>
+            <a href="#sports">Sports</a>
+        </div>
+    </div>
+</section>
+<section id="featured-products" class="featured-products">
+    <div class="container">
+        <h2>Featured Products</h2>
+        <div class="category-header">
+           <h3 id="electronics" class="category-title">
+             Electronics
+           </h3>
+           <a href="#spotlight" class="more-link">
+              View More <i class="bi bi-arrow-right"></i>
+           </a>
+        </div>
+     <div class="products-grid">
+        <div class="product-card">
+          <span class="badge">20%OFF</span>
+          <img src="images\iphone 16.jpg" alt="iPhone 16">
+          <div class="product-overlay">
+            <a href="#iphone 16">View More</a>
+          </div>
+          <h4>iPhone 16</h4>
+          <p class="price">$38,500</p>
+     </div>
+
+     <div class="product-card">
+      <span class="badge">New</span>
+      <img src="images\smart watch.jpg" alt="Smart Watch">
+      <div class="product-overlay">
+        <a href="#smart-watch">View More</a>
+      </div>
+      <h4>Smart Watch</h4>
+      <p class="price">$800</p>
+     </div>
+
+     <div class="product-card">
+       <span class="badge">Best Seller</span>
+       <img src="images\head phone.jpg" alt="Head Phone">
+       <div class="product-overlay">
+          <a href="#head-phone">View More</a>
+       </div>
+       <h4>Head Phone</h4>
+       <p class="price">$420</p>
+     </div>
+    </div>
+    <div class="category-header">
+       <h3 id="fashion" class="category-title">
+          Fashion
+       </h3>
+       <a href="#spotlight" class="more-link">
+         View More <i class="bi bi-arrow-right"></i>
+       </a>
+    </div>
+    <div class="products-grid">
+       <div class="product-card">
+          <span class="badge">New</span>
+          <img src="images\hoodie.jpg" alt="Hoodie">
+          <div class="product-overlay">
+             <a href="#hoodie">View More</a>
+          </div>
+          <h4>Hoodie</h4>
+          <p class="price">$746</p>
+       </div>
+       <div class="product-card">
+          <span class="badge">Best Seller</span>
+          <img src="images\sneakers.jpg" alt="Sneaker">
+          <div class="product-overlay">
+             <a href="#sneaker">View More</a>
+          </div>
+          <h4>Sneaker</h4>
+          <p class="price">$333</p>
+       </div>
+       <div class="product-card">
+          <span class="badge">20% OFF</span>
+          <img src="images\Backpack.jpg" alt="Backpack">
+          <div class="product-overlay">
+             <a href="#backpack">View More</a>
+          </div>
+          <h4>Backpack</h4>
+          <p class="price">$1,500</p>
+       </div>
+    </div>
+    <div class="category-header">
+       <h3 id="home-category" class="category-title">
+          Home
+       </h3>
+       <a href="#spotlight" class="more-link">
+         View More <i class="bi bi-arrow-right"></i>
+       </a>
+    </div>
+    <div class="products-grid">
+       <div class="product-card">
+          <span class="badge">New</span>
+          <img src="images\wall clock.jpg" alt="Wall Clock">
+          <div class="product-overlay">
+             <a href="#wall-clock">View More</a>
+          </div>
+          <h4>Wall Clock</h4>
+          <p class="price">$800</p>
+       </div>
+       <div class="product-card">
+          <span class="badge">Best Seller</span>
+          <img src="images\coffee maker.jpg" alt="Coffee Maker">
+          <div class="product-overlay">
+             <a href="#coffee-maker">View More</a>
+          </div>
+          <h4>Coffee Maker</h4>
+          <p class="price">$390</p>
+       </div>
+       <div class="product-card">
+          <span class="badge">20% OFF</span>
+          <img src="images\table lamp.jpg" alt="Table Lamb">
+          <div class="product-overlay">
+             <a href="#table-lamp">View More</a>
+          </div>
+          <h4>Table Lamp</h4>
+          <p class="price">$2,350</p>
+       </div>
+    </div>
+    <div class="category-header">
+       <h3 id="beauty" class="category-title">
+          Beauty
+       </h3>
+       <a href="#spotlight" class="more-link">
+         View More <i class="bi bi-arrow-right"></i>
+       </a>
+    </div>
+    <div class="products-grid">
+       <div class="product-card">
+          <span class="badge">20% OFF</span>
+          <img src="images\face serum.jpg" alt="Face Serum">
+          <div class="product-overlay">
+             <a href="#face-serum">View More</a>
+          </div>
+          <h4>Face Serum</h4>
+          <p class="price">$1,450</p>
+       </div>
+       <div class="product-card">
+          <span class="badge">Best Seller</span>
+          <img src="images\lip gloss.jpg" alt="Lip Gloss">
+          <div class="product-overlay">
+             <a href="#lip-gloss">View More</a>
+          </div>
+          <h4>Lip Gloss</h4>
+          <p class="price">$230</p>
+       </div>
+       <div class="product-card">
+          <span class="badge">New</span>
+          <img src="images\hair dryer.jpg" alt="Hair Dryer">
+          <div class="product-overlay">
+             <a href="#hair-dryer">View More</a>
+          </div>
+          <h4>Hair Dryer</h4>
+          <p class="price">$400</p>
+       </div>
+    </div>
+     <div class="category-header">
+       <h3 id="sports" class="category-title">
+          Sports
+       </h3>
+       <a href="#spotlight" class="more-link">
+         View More <i class="bi bi-arrow-right"></i>
+       </a>
+    </div>
+    <div class="products-grid">
+       <div class="product-card">
+          <span class="badge">Best Seller</span>
+          <img src="images\yoga mat.jpg" alt="Yoga Mat">
+          <div class="product-overlay">
+             <a href="#yoga-mat">View More</a>
+          </div>
+          <h4>Yoga Mat</h4>
+          <p class="price">$220</p>
+       </div>
+       <div class="product-card">
+          <span class="badge">New</span>
+          <img src="images\football.jpg" alt="Foot Ball">
+          <div class="product-overlay">
+             <a href="#foot-ball">View More</a>
+          </div>
+          <h4>Foot Ball</h4>
+          <p class="price">$500</p>
+       </div>
+       <div class="product-card">
+          <span class="badge">20% OFF</span>
+          <img src="images\dumbbells.jpg" alt="Dumbbells">
+          <div class="product-overlay">
+             <a href="#dumbbells">View More</a>
+          </div>
+          <h4>Dumbbells</h4>
+          <p class="price">$2,000</p>
+       </div>
+    </div>
+</section>
+<section id="spotlight" class="spotlight">
+    <div class="container">
+        <h2>Product Spotlight</h2>
+        <div class="spotlight-grid">
+             <div id="iphone 16" class="spotlight-card">
+                <img src="images/iphone 16.jpg" alt="iPhone 16">
+                <div class="spotlight-info">
+                <span class="spotlight-badge">New</span>
+                <h3>iPhone 16</h3>
+                <p class="description">
+                   Premium smartphone with a powerful processor, stunning display, and all-day battery life.
+                 </p>
+                 <ul class="features">
+                    <li><i class="bi bi-check-circle-fill"></i> 48MP Camera</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Fast Performance</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Long Battery Life</li>
+                 </ul>
+                 <div class="spotlight-footer">
+                   <span class="price">$38,500</span>
+                   <a href="#" class="spotlight-btn">Buy Now</a>
+                 </div>
+             </div>
+          </div>
+          <div id="smart-watch" class="spotlight-card">
+             <img src="images/smart watch.jpg" alt="Smart Watch">
+             <div class="spotlight-info">
+                <span class="spotlight-badge">Best Seller</span>
+                <h3>Smart Watch</h3>
+                <p class="description">
+                   Stay connected, track your fitness, and monitor your health with this stylish smart watch.
+                </p>
+                <ul class="features">
+                   <li><i class="bi bi-check-circle-fill"></i> Heart Rate Monitor</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Fitness Tracking</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Long Battery Life</li>
+                </ul>
+                <div class="spotlight-footer">
+                   <span class="price">$800</span>
+                   <a href="#" class="spotlight-btn">Buy Now</a>
+                </div>
+             </div>
+          </div>
+          <div id="head-phone" class="spotlight-card">
+             <img src="images/head phone.jpg" alt="Headphones">
+             <div class="spotlight-info">
+                <span class="spotlight-badge">20% OFF</span>
+                <h3>Head Phone</h3>
+                <p class="description">
+                    Enjoy immersive sound with crystal-clear audio and comfortable all-day wear.
+                </p>
+                <ul class="features">
+                    <li><i class="bi bi-check-circle-fill"></i> Noise Isolation</li>
+                    <li><i class="bi bi-check-circle-fill"></i> High Quality Sound</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Comfortable Design</li>
+                </ul>
+                <div class="spotlight-footer">
+                   <span class="price">$420</span>
+                   <a href="#" class="spotlight-btn">Buy Now</a>
+                </div>
+             </div>
+          </div>
+          <div id="hoodie" class="spotlight-card">
+             <img src="images/hoodie.jpg" alt="Hoodie">
+             <div class="spotlight-info">
+                <span class="spotlight-badge">New</span>
+                <h3>Hoodie</h3>
+                <p class="description">
+                   Soft and comfortable hoodie designed for everyday style and warmth.
+                </p>
+                <ul class="features">
+                   <li><i class="bi bi-check-circle-fill"></i> Premium Fabric</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Modern Design</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Comfortable Fit</li>
+                </ul>
+                <div class="spotlight-footer">
+                   <span class="price">$746</span>
+                   <a href="#" class="spotlight-btn">Buy Now</a>
+                </div>
+             </div>
+          </div>
+          <div id="sneaker" class="spotlight-card">
+              <img src="images/sneakers.jpg" alt="Sneakers">
+              <div class="spotlight-info">
+                <span class="spotlight-badge">Best Seller</span>
+                <h3>Sneaker</h3>
+                <p class="description">
+                   Lightweight sneakers that provide comfort, durability, and everyday performance.
+                </p>
+                <ul class="features">
+                   <li><i class="bi bi-check-circle-fill"></i> Breathable Material</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Lightweight Design</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Non-Slip Sole</li>
+                </ul>
+                <div class="spotlight-footer">
+                   <span class="price">$333</span>
+                   <a href="#" class="spotlight-btn">Buy Now</a>
+                </div>
+             </div>
+          </div>
+          <div id="backpack" class="spotlight-card">
+             <img src="images/Backpack.jpg" alt="Backpack">
+             <div class="spotlight-info">
+                <span class="spotlight-badge">20% OFF</span>
+                <h3>Backpack</h3>
+                <p class="description">
+                   A spacious and stylish backpack, perfect for school, travel, and everyday use.
+                </p>
+                <ul class="features">
+                   <li><i class="bi bi-check-circle-fill"></i> Large Storage Space</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Water Resistant</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Comfortable Shoulder Straps</li>
+                </ul>
+                <div class="spotlight-footer">
+                   <span class="price">$1,500</span>
+                   <a href="#" class="spotlight-btn">Buy Now</a>
+                </div>
+              </div>
+          </div>
+          <div id="wall-clock" class="spotlight-card">
+              <img src="images/wall clock.jpg" alt="Wall Clock">
+              <div class="spotlight-info">
+                <span class="spotlight-badge">New</span>
+                <h3>Wall Clock</h3>
+                <p class="description">
+                   Modern wall clock with a clean design that adds elegance to any room.
+                </p>
+                <ul class="features">
+                   <li><i class="bi bi-check-circle-fill"></i> Silent Movement</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Modern Design</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Easy to Hang</li>
+                </ul>
+                <div class="spotlight-footer">
+                   <span class="price">$800</span>
+                   <a href="#" class="spotlight-btn">Buy Now</a>
+                </div>
+             </div>
+          </div>
+          <div id="coffee-maker" class="spotlight-card">
+             <img src="images/coffee maker.jpg" alt="Coffee Maker">
+             <div class="spotlight-info">
+                <span class="spotlight-badge">Best Seller</span>
+                <h3>Coffee Maker</h3>
+                <p class="description">
+                   Brew rich and delicious coffee every morning with one touch.
+                </p>
+                <ul class="features">
+                   <li><i class="bi bi-check-circle-fill"></i> Fast Brewing</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Energy Saving</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Easy to Clean</li>
+                </ul>
+                <div class="spotlight-footer">
+                   <span class="price">$390</span>
+                   <a href="#" class="spotlight-btn">Buy Now</a>
+                </div>
+             </div>
+          </div>
+          <div id="table-lamp" class="spotlight-card">
+             <img src="images/table lamp.jpg" alt="Table Lamp">
+             <div class="spotlight-info">
+                <span class="spotlight-badge">20% OFF</span>
+                <h3>Table Lamp</h3>
+                <p class="description">
+                   Elegant table lamp that creates a warm atmosphere for your workspace.
+                </p>
+                <ul class="features">
+                   <li><i class="bi bi-check-circle-fill"></i> Adjustable Brightness</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Modern Style</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Energy Efficient</li>
+                </ul>
+                <div class="spotlight-footer">
+                   <span class="price">$2,350</span>
+                   <a href="#" class="spotlight-btn">Buy Now</a>
+                </div>
+             </div>
+          </div>
+          <div id="face-serum" class="spotlight-card">
+             <img src="images/face serum.jpg" alt="Face Serum">
+             <div class="spotlight-info">
+                <span class="spotlight-badge">20% OFF</span>
+                <h3>Face Serum</h3>
+                <p class="description">
+                   Nourishes your skin deeply, leaving it soft, smooth, and naturally radiant.
+                </p>
+                <ul class="features">
+                   <li><i class="bi bi-check-circle-fill"></i> Deep Hydration</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Vitamin Rich Formula</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Suitable for All Skin Types</li>
+                </ul>
+                <div class="spotlight-footer">
+                   <span class="price">$1,450</span>
+                   <a href="#" class="spotlight-btn">Buy Now</a>
+                </div>
+             </div>
+           </div>
+           <div id="lip-gloss" class="spotlight-card">
+              <img src="images/lip gloss.jpg" alt="Lip Gloss">
+              <div class="spotlight-info">
+                 <span class="spotlight-badge">Best Seller</span>
+                 <h3>Lip Gloss</h3>
+                 <p class="description">
+                   Add a glossy finish to your lips with a smooth, lightweight formula that lasts all day.
+                 </p>
+                 <ul class="features">
+                    <li><i class="bi bi-check-circle-fill"></i> Long Lasting Shine</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Moisturizing Formula</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Non-Sticky Texture</li>
+                 </ul>
+                 <div class="spotlight-footer">
+                   <span class="price">$230</span>
+                   <a href="#" class="spotlight-btn">Buy Now</a>
+                </div>
+             </div>
+          </div>
+          <div id="hair-dryer" class="spotlight-card">
+             <img src="images/hair dryer.jpg" alt="Hair Dryer">
+             <div class="spotlight-info">
+                <span class="spotlight-badge">New</span>
+                <h3>Hair Dryer</h3>
+                <p class="description">
+                   Dry and style your hair quickly with powerful airflow and adjustable heat settings.
+                </p>
+                <ul class="features">
+                    <li><i class="bi bi-check-circle-fill"></i> Fast Drying</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Multiple Heat Levels</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Lightweight Design</li>
+                </ul>
+                <div class="spotlight-footer">
+                   <span class="price">$400</span>
+                   <a href="#" class="spotlight-btn">Buy Now</a>
+                </div>
+             </div>
+          </div>
+          <div id="yoga-mat" class="spotlight-card">
+             <img src="images/yoga mat.jpg" alt="Yoga Mat">
+             <div class="spotlight-info">
+                <span class="spotlight-badge">Best Seller</span>
+                <h3>Yoga Mat</h3>
+                <p class="description">
+                   Comfortable and durable yoga mat designed for better grip during every workout.
+                </p>
+                <ul class="features">
+                   <li><i class="bi bi-check-circle-fill"></i> Anti-Slip Surface</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Lightweight Material</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Easy to Carry</li>
+                </ul>
+                <div class="spotlight-footer">
+                   <span class="price">$220</span>
+                   <a href="#" class="spotlight-btn">Buy Now</a>
+                </div>
+             </div>
+          </div>
+          <div id="foot-ball" class="spotlight-card">
+             <img src="images/football.jpg" alt="Football">
+             <div class="spotlight-info">
+                <span class="spotlight-badge">New</span>
+                <h3>Foot ball</h3>
+                <p class="description">
+                   High-quality football with excellent grip and durability for training and matches.
+                </p>
+                <ul class="features">
+                   <li><i class="bi bi-check-circle-fill"></i> Durable Material</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Professional Design</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Suitable for All Ages</li>
+                </ul>
+                <div class="spotlight-footer">
+                   <span class="price">$500</span>
+                   <a href="#" class="spotlight-btn">Buy Now</a>
+                </div>
+             </div>
+          </div>
+          <div id="dumbbells" class="spotlight-card">
+             <img src="images/dumbbells.jpg" alt="Dumbbells">
+             <div class="spotlight-info">
+                <span class="spotlight-badge">20% OFF</span>
+                <h3>Dumbbells</h3>
+                <p class="description">
+                   Build strength and improve your workouts with durable dumbbells for home fitness.
+                </p>
+                <ul class="features">
+                   <li><i class="bi bi-check-circle-fill"></i> Comfortable Grip</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Heavy Duty Material</li>
+                   <li><i class="bi bi-check-circle-fill"></i> Perfect for Home Gym</li>
+                </ul>
+                <div class="spotlight-footer">
+                   <span class="price">$2,000</span>
+                   <a href="#dumbbells" class="spotlight-btn">Buy Now</a>
+                </div>
+             </div>
+          </div>
+       </div>
+    </div>
+</section>
+<section id="reviews" class="reviews">
+    <div class="container">
+        <h2>Customer Reviews</h2>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <h4>Fayrouz Mohamed</h4>
+                <div class="stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                    Excellent products and super fast delivery. I will definitely shop again!
+                </p>
+            </div>
+            <div class="review-card">
+                <h4>Mohamed Salah</h4>
+                <div class="stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                </div>
+                <p>
+                    Great quality with affordable prices. Highly recommended.
+                </p>
+            </div>
+            <div class="review-card">
+                <h4>Lames Ali</h4>
+                <div class="stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                    Amazing customer service and a wonderful shopping experience.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="contact" class="contact">
+    <div class="container">
+        <h2>Stay Connected</h2>
+        <p class="contact-text">
+            Subscribe to our newsletter and send us your message. We'd love to hear from you!
+        </p>
+        <form class="contact-form">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <input
+                        type="text"
+                        class="form-control"
+                        placeholder="Your Name"
+                        required>
+                </div>
+                <div class="col-md-6">
+                    <input
+                        type="email"
+                        class="form-control"
+                        placeholder="Your Email"
+                        required>
+                </div>
+                <div class="col-12">
+                    <textarea
+                        class="form-control"
+                        rows="6"
+                        placeholder="Message"
+                        required></textarea>
+                </div>
+                <div class="col-12 text-center">
+                    <button type="submit" class="contact-btn">
+                        Subscribe
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-column">
+                <h3><span class="cub">Cub</span><span class="mart">Mart</span></h3>
+                <p>
+                    CubMart is your one-stop online store for electronics, fashion,
+                    home essentials, beauty products, and sports equipment at the best prices.
+                </p>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#featured-products">Products</a></li>
+                    <li><a href="#deals">Deals</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="#electronics">Electronics</a></li>
+                    <li><a href="#fashion">Fashion</a></li>
+                    <li><a href="#home-category">Home</a></li>
+                    <li><a href="#beauty">Beauty</a></li>
+                    <li><a href="#sports">Sports</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact Info</h4>
+                <p><i class="bi bi-geo-alt-fill"></i> Egypt</p>
+                <p><i class="bi bi-envelope-fill"></i> info@cubmart.com</p>
+                <p><i class="bi bi-telephone-fill"></i> +20 100 000 0000</p>
+            </div>
+        </div>
+        <hr>
+        <div class="copyright">
+            © 2026 CubMart. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+</body>
+</html>
+   
